@@ -21,3 +21,41 @@ Python, FastAPI, Pydantic, pytesseract, Pillow, SQLite, openpyxl, pytest
        pip install fastapi uvicorn python-multipart pydantic pytesseract pillow openpyxl pytest
 
 ## Usage
+
+### 1. Start the API
+
+```bash
+uvicorn api:app --reload
+```
+
+Open http://127.0.0.1:8000/docs, choose `POST /api/invoices/upload`, click **Try it out**, and upload a JPG or PNG invoice.
+
+### 2. Read the response
+
+- `success`: `true` if the invoice was saved, `false` if it already exists
+- `needs_review`: `true` if the totals don't add up
+- `invoice`: the extracted fields and items
+
+### 3. Export to Excel
+
+```bash
+python excel_export.py
+```
+
+This creates `invoices.xlsx`, with invoices that need review highlighted in red.
+
+### 4. List invoices that need review
+
+```bash
+python database.py
+```
+
+### 5. Run the tests
+
+```bash
+pytest
+```
+
+## License
+
+See the [LICENSE](LICENSE) file.
