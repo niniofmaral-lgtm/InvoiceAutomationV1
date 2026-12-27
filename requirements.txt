@@ -1,0 +1,4 @@
+pydantic
+openpyxl
+pytesseract
+Pillow
