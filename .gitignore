@@ -1,4 +1,6 @@
 .venv/
+.env
+tesseract/
 __pycache__/
 *.py[cod]
 invoices.db
