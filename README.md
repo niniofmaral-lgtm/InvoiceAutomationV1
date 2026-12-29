@@ -2,6 +2,10 @@
 
 A Python tool that reads invoice images with OCR, extracts the key fields, checks that the totals add up, and stores the results.
 
+## Demo
+
+[Watch the 37-second demo](demo.mp4) — upload an invoice photo, OCR extracts the data, a wrong total is flagged for review, and the result is exported to Excel.
+
 ## Features
 - Text extraction from JPG and PNG invoices using Tesseract
 - Field parsing with regular expressions (vendor, number, date, currency, items, tax, discount, total)
